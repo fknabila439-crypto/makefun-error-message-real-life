@@ -1,0 +1,1 @@
+ERR_SOCK_NOT_FOUND: The dryer completed successfully, but one sock is missing and refuses to explain itself.
