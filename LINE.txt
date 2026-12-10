@@ -1,1 +1,1 @@
-ERR_SOCK_NOT_FOUND: The dryer completed successfully, but one sock is missing and refuses to explain itself.
+ERR_FOOD_COLD: The microwave heated the plate, the bowl, and everything except the food.
