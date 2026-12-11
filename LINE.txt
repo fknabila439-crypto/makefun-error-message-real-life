@@ -1,1 +1,1 @@
-ERR_FOOD_COLD: The microwave heated the plate, the bowl, and everything except the food.
+ERR_SNACK_STUCK: Your snack is visible, reachable, and exactly one centimetre from falling, forever.
